@@ -52,6 +52,7 @@ const pageHasDialects = Object.keys(dialects).includes(
         </div>
         <div class="right-aside-container">
           <RightAside />
+          <div id="ikp-sidebar-chat-target"></div>
         </div>
       </div>
     </div>
@@ -84,6 +85,7 @@ const pageHasDialects = Object.keys(dialects).includes(
       }
 
       .right-aside-container {
+        display: flex;
         pointer-events: all;
       }
 
@@ -546,6 +548,10 @@ const pageHasDialects = Object.keys(dialects).includes(
         overflow: hidden;
         margin: 0 !important;
         padding: 0 !important;
+      }
+
+      #ikp-sidebar-chat-target{
+        height: 100%;
       }
     </style>
   </body>
